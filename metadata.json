@@ -1,0 +1,5 @@
+{
+  "name": "简直太棒了的拼图纯网页版",
+  "description": "一个优雅的、基于 Canvas 物理引擎的本地图片交互拼图工具。",
+  "requestFramePermissions": []
+}
